@@ -1,0 +1,28 @@
+appId: com.walsenburg.ethicsofwar2
+productName: Ethics of War II - Walsenburg Protocol
+directories:
+  output: release
+files:
+  - dist/**/*
+  - desktop/main.cjs
+  - package.json
+  - "!node_modules/**"
+asar: true
+extraMetadata:
+  main: desktop/main.cjs
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Ethics of War II - Walsenburg Protocol
+portable:
+  artifactName: "Ethics-of-War-II-Portable-${version}.${ext}"
